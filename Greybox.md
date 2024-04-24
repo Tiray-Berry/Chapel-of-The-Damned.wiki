@@ -1,3 +1,3 @@
 This is the first iteration of my map and definitely probably the hardest part of the process. The way I went about designing rooms went in a few steps. First draw a top down layout of the map. Second create a rough block-out of the room with floors and walls. Then reshape it until the size and dimensions felt correct before finally adding a ceiling. My original designs were boring so I took special liberty to just let my creativity flow and not get too caught up on making a realistically constructed space and I am liking the results.
 
-Here's a link to a video detailing my current progress in developing my level.
+Here's a link to a video detailing my current progress in developing my level https://youtu.be/fTTPTO78xs8
